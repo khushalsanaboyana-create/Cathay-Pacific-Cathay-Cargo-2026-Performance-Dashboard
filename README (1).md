@@ -4,8 +4,6 @@ A Power BI dashboard covering January to November 2026.
 
 *Unofficial student project. Not affiliated with or endorsed by Cathay.*
 
-![Dashboard](images/dashboard.png)
-
 ## Questions
 - How did Cathay Pacific's passenger numbers change month by month?
 - How much of its seat capacity was filled?
@@ -32,6 +30,7 @@ Cargo Load Factor = DIVIDE(SUM(Cargo[RFTK_000]), SUM(Cargo[AFTK_000]))
 - Cargo figures for April, June, August and October were derived from year-to-date totals.
 - ASK and RPK are seat-kilometres offered and flown (in thousands).
 - Year-on-year changes are taken from the official release.
+- Wikimedia Common: For Taking a Cathay Pacific Boeing 747-8F
 
 ## Files
 - `data/`: the two CSV files
