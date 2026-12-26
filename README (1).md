@@ -30,7 +30,6 @@ Cargo Load Factor = DIVIDE(SUM(Cargo[RFTK_000]), SUM(Cargo[AFTK_000]))
 - Cargo figures for April, June, August and October were derived from year-to-date totals.
 - ASK and RPK are seat-kilometres offered and flown (in thousands).
 - Year-on-year changes are taken from the official release.
-- Wikimedia Common: For Taking a Cathay Pacific Boeing 747-8F
 
 ## Files
 - `data/`: the two CSV files
@@ -38,4 +37,5 @@ Cargo Load Factor = DIVIDE(SUM(Cargo[RFTK_000]), SUM(Cargo[AFTK_000]))
 - `images/`: dashboard screenshot
 
 ## Photo credit
-Photo: [Author], Wikimedia Commons, [Licence]. [Link to file page]
+Source: Wikimedia Common
+
